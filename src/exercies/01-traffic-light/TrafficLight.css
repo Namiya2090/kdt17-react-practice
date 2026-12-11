@@ -1,0 +1,136 @@
+:root {
+  --red-color: #ff4848;
+  --yellow-color: #ffcd36;
+  --green-color: #36dc75;
+
+  --red-shadow-color: #ff484880;
+  --yellow-shadow-color: #ffcd3680;
+  --green-shadow-color: #36dc7580;
+
+  --red-font-color: #fde047;
+  --yellow-font-color: #0284c7;
+  --green-font-color: #db2777;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: sans-serif;
+}
+
+/* ------------------------------ */
+
+.traffic-app {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+
+  min-height: 100vh;
+  transition: background-color 0.3s;
+}
+
+.traffic-app.red {
+  background-color: var(--red-color);
+}
+.traffic-app.yellow {
+  background-color: var(--yellow-color);
+}
+.traffic-app.green {
+  background-color: var(--green-color);
+}
+
+/* ------------------------------ */
+
+.traffic-app h1 {
+  color: #334155;
+  font-size: 20px;
+  letter-spacing: 4px;
+}
+
+/* ------------------------------ */
+
+.traffic-light {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+
+  padding: 24px;
+  border-radius: 24px;
+  background-color: #292b30;
+  box-shadow: 0 8px 20px #00000026;
+}
+
+.light {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background-color: #45474b;
+  transition:
+    background-color 0.3s,
+    box-shadow 0.3s;
+}
+
+.traffic-app.red .light.active {
+  background-color: var(--red-color);
+  box-shadow: 0 0 24px var(--red-shadow-color);
+}
+
+.traffic-app.yellow .light.active {
+  background-color: var(--yellow-color);
+  box-shadow: 0 0 24px var(--yellow-shadow-color);
+}
+
+.traffic-app.green .light.active {
+  background-color: var(--green-color);
+  box-shadow: 0 0 24px var(--green-shadow-color);
+}
+
+/* ------------------------------ */
+
+.message {
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.traffic-app.red .message {
+  color: var(--red-font-color);
+}
+.traffic-app.yellow .message {
+  color: var(--yellow-font-color);
+}
+.traffic-app.green .message {
+  color: var(--green-font-color);
+}
+
+/* ------------------------------ */
+
+.actions {
+  display: flex;
+  gap: 12px;
+}
+
+.actions button {
+  padding: 14px 24px;
+  border: none;
+  border-radius: 10px;
+  background-color: #334155;
+
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.actions button:last-child {
+  background-color: #e2e8f0;
+  color: #334155;
+}
+
+.actions button:active {
+  transform: scale(0.96);
+}
