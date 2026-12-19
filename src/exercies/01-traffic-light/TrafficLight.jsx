@@ -1,5 +1,5 @@
 import { useState, useRef } from "react";
-import "./TrafficLight.css";
+import styles from "./TrafficLight.module.css";
 
 function TrafficLight() {
   // 신호등
@@ -32,18 +32,26 @@ function TrafficLight() {
   }
 
   return (
-    <main className={`traffic-app ${signals[index].color}`}>
+    <main
+      className={`${styles.trafficApp} ${styles[`${signals[index].color}`]}`}
+    >
       <h1>TRAFFIC LIGHT</h1>
 
-      <div className="traffic-light" ref={trafficLight}>
-        <div className={`light ${index === 0 ? "active" : null}`}></div>
-        <div className={`light ${index === 1 ? "active" : null}`}></div>
-        <div className={`light ${index === 2 ? "active" : null}`}></div>
+      <div className={styles.trafficLight} ref={trafficLight}>
+        <div
+          className={`${styles.light} ${index === 0 ? styles.active : ""}`}
+        ></div>
+        <div
+          className={`${styles.light} ${index === 1 ? styles.active : ""}`}
+        ></div>
+        <div
+          className={`${styles.light} ${index === 2 ? styles.active : ""}`}
+        ></div>
       </div>
 
-      <p className="message">{signals[index].message}</p>
+      <p className={styles.message}>{signals[index].message}</p>
 
-      <div className="actions">
+      <div className={styles.actions}>
         <button type="button" onClick={prevSignal}>
           이전 신호
         </button>

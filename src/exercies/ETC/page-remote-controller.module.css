@@ -1,0 +1,58 @@
+.controller {
+  position: fixed;
+  top: 50%;
+  right: 50px;
+  transform: translateY(-50%);
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+
+  padding: 16px;
+  border-radius: 8px;
+  background-color: #111827;
+}
+
+.title {
+  padding-bottom: 8px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  color: #10b981;
+}
+
+.btnList {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+
+  width: 100%;
+  list-style-type: none;
+}
+
+.btnItem {
+  width: 100%;
+}
+
+.btn {
+  width: 100%;
+  padding: 2px 0;
+  border: none;
+  border-radius: 4px;
+  background-color: transparent;
+
+  color: #94a3b8;
+  cursor: pointer;
+}
+
+.btn.active {
+  color: #fff;
+  background-color: rgba(255, 255, 255, 0.06);
+}
+
+@media (hover: hover) {
+  .btn:hover {
+    color: #fff;
+    background-color: rgba(255, 255, 255, 0.06);
+  }
+}
