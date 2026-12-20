@@ -1,11 +1,3 @@
-* {
-  box-sizing: border-box;
-}
-
-body {
-  margin: 0;
-}
-
 .battery-app {
   box-sizing: border-box;
   padding: 24px;
