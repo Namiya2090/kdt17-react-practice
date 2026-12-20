@@ -1,7 +1,7 @@
 import { useState } from "react";
-import PageRemote from "./exercies/ETC/page-remote-controller";
-import TrafficLight from "./exercies/01-traffic-light/TrafficLight";
-import Battery from "./exercies/02-battery/Battery";
+import PageRemote from "./exercise/ETC/page-remote-controller";
+import TrafficLight from "./exercise/01-traffic-light/TrafficLight";
+import Battery from "./exercise/02-battery/Battery";
 
 // 페이지 객체
 const pages = [
